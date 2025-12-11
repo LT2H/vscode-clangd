@@ -16,6 +16,7 @@ import * as typeHierarchy from './type-hierarchy';
 export const clangdDocumentSelector = [
   {scheme: 'file', language: 'c'},
   {scheme: 'file', language: 'cpp'},
+  {scheme: 'file', language: 'cpp2'},
   {scheme: 'file', language: 'cuda-cpp'},
   {scheme: 'file', language: 'objective-c'},
   {scheme: 'file', language: 'objective-cpp'},
